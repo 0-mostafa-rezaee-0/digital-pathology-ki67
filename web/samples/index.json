@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Bladder_38000_40000_1_1",
+    "label": "Bladder 38000 40000 1 1",
+    "split": "extra",
+    "kind": "Bladder, worst for version 2",
+    "note": "From the test sets. No method was trained or tuned on it. Picked by rule, not by eye.",
+    "annotated": 67,
+    "true_positive": 6,
+    "true_index": 9.0
+  },
+  {
+    "name": "Bladder_38000_40000_2_3",
+    "label": "Bladder 38000 40000 2 3",
+    "split": "extra",
+    "kind": "Bladder, typical",
+    "note": "From the test sets. No method was trained or tuned on it. Picked by rule, not by eye.",
+    "annotated": 129,
+    "true_positive": 34,
+    "true_index": 26.4
+  },
+  {
+    "name": "Lung_28000_30000_2_1",
+    "label": "Lung 28000 30000 2 1",
+    "split": "extra",
+    "kind": "Lung, typical",
+    "note": "From the test sets. No method was trained or tuned on it. Picked by rule, not by eye.",
+    "annotated": 67,
+    "true_positive": 7,
+    "true_index": 10.4
+  },
+  {
+    "name": "Breast_639",
+    "label": "Breast 639",
+    "split": "extra",
+    "kind": "Breast, typical",
+    "note": "From the test sets. No method was trained or tuned on it. Picked by rule, not by eye.",
+    "annotated": 186,
+    "true_positive": 104,
+    "true_index": 55.9
+  },
+  {
+    "name": "Breast_7",
+    "label": "Breast 7",
+    "split": "extra",
+    "kind": "Breast, worst for version 1",
+    "note": "From the test sets. No method was trained or tuned on it. Picked by rule, not by eye.",
+    "annotated": 178,
+    "true_positive": 62,
+    "true_index": 34.8
+  },
+  {
+    "name": "22_2",
+    "label": "22 2",
+    "split": "test",
+    "kind": "Breast, enlarged copy",
+    "note": "One of version 1's four test tiles: an enlarged copy of a breast image.",
+    "annotated": 136,
+    "true_positive": 10,
+    "true_index": 7.4
+  },
+  {
+    "name": "34_3",
+    "label": "34 3",
+    "split": "test",
+    "kind": "Breast, enlarged copy",
+    "note": "One of version 1's four test tiles: an enlarged copy of a breast image.",
+    "annotated": 100,
+    "true_positive": 21,
+    "true_index": 21.0
+  },
+  {
+    "name": "6_2",
+    "label": "6 2",
+    "split": "test",
+    "kind": "Breast, enlarged copy",
+    "note": "One of version 1's four test tiles: an enlarged copy of a breast image.",
+    "annotated": 46,
+    "true_positive": 22,
+    "true_index": 47.8
+  },
+  {
+    "name": "799_2",
+    "label": "799 2",
+    "split": "test",
+    "kind": "Breast, enlarged copy",
+    "note": "One of version 1's four test tiles: an enlarged copy of a breast image.",
+    "annotated": 63,
+    "true_positive": 1,
+    "true_index": 1.6
+  },
+  {
+    "name": "Bladder1",
+    "label": "Bladder1",
+    "split": "dev",
+    "kind": "Used to tune version 1",
+    "note": "Version 1's settings were chosen on this tile, so its score here is flattering.",
+    "annotated": 183,
+    "true_positive": 15,
+    "true_index": 8.2
+  },
+  {
+    "name": "Lung1",
+    "label": "Lung1",
+    "split": "dev",
+    "kind": "Used to tune version 1",
+    "note": "Version 1's settings were chosen on this tile, so its score here is flattering.",
+    "annotated": 61,
+    "true_positive": 11,
+    "true_index": 18.0
+  }
+]

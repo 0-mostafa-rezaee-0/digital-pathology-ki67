@@ -1,0 +1,128 @@
+{
+ "testA": {
+  "v1": {
+   "frozen": 6.200104120226127,
+   "calibrated": 5.6816123128457425,
+   "calibrated_range": [
+    4.92756412985976,
+    6.850405494697364
+   ],
+   "frozen_cutoff": 0.125,
+   "usual_cutoff": 0.17999999999999997
+  },
+  "v1-retuned": {
+   "frozen": 7.917053534687539,
+   "calibrated": 5.762050657856907,
+   "calibrated_range": [
+    4.961312294279799,
+    7.074401808139967
+   ],
+   "frozen_cutoff": 0.1,
+   "usual_cutoff": 0.19999999999999996
+  },
+  "instanseg": {
+   "frozen": 7.384086268101503,
+   "calibrated": 5.9876542438978015,
+   "calibrated_range": [
+    5.172801811214638,
+    7.4765813042459355
+   ],
+   "frozen_cutoff": 0.125,
+   "usual_cutoff": 0.25999999999999995
+  },
+  "net": {
+   "frozen": 8.75626340387396,
+   "calibrated": 4.735427257248963,
+   "calibrated_range": [
+    4.0462726547260885,
+    5.373257311500723
+   ],
+   "frozen_cutoff": 0.3,
+   "usual_cutoff": 0.9000000000000004
+  }
+ },
+ "testB": {
+  "v1": {
+   "frozen": 21.2836427712251,
+   "calibrated": 10.585495575631628,
+   "calibrated_range": [
+    8.543548620950313,
+    17.821624733868784
+   ],
+   "frozen_cutoff": 0.125,
+   "usual_cutoff": 0.7799999999999999
+  },
+  "v1-retuned": {
+   "frozen": 21.442856477837093,
+   "calibrated": 9.548618305008063,
+   "calibrated_range": [
+    7.80601295842563,
+    15.073591766215973
+   ],
+   "frozen_cutoff": 0.1,
+   "usual_cutoff": 0.7899999999999999
+  },
+  "instanseg": {
+   "frozen": 19.42693106736651,
+   "calibrated": 11.95462397380978,
+   "calibrated_range": [
+    9.847280220862316,
+    16.383068305474776
+   ],
+   "frozen_cutoff": 0.125,
+   "usual_cutoff": 0.7799999999999999
+  },
+  "net": {
+   "frozen": 9.801535333616942,
+   "calibrated": 7.929156723681586,
+   "calibrated_range": [
+    5.92055391760507,
+    11.334340934895032
+   ],
+   "frozen_cutoff": 0.3,
+   "usual_cutoff": 0.8500000000000003
+  }
+ },
+ "testC": {
+  "v1": {
+   "frozen": 25.961113385091974,
+   "calibrated": 17.41116190773048,
+   "calibrated_range": [
+    13.925354156612952,
+    28.70792949004053
+   ],
+   "frozen_cutoff": 0.125,
+   "usual_cutoff": 0.45999999999999996
+  },
+  "v1-retuned": {
+   "frozen": 25.837470663600755,
+   "calibrated": 16.445823116048395,
+   "calibrated_range": [
+    13.304709941288161,
+    26.980228486189258
+   ],
+   "frozen_cutoff": 0.1,
+   "usual_cutoff": 0.45999999999999996
+  },
+  "instanseg": {
+   "frozen": 6.693197119873644,
+   "calibrated": 7.188856276412944,
+   "calibrated_range": [
+    5.618542735343314,
+    12.24656415711455
+   ],
+   "frozen_cutoff": 0.125,
+   "usual_cutoff": 0.16999999999999996
+  },
+  "net": {
+   "frozen": 21.59480981917125,
+   "calibrated": 7.665622781973465,
+   "calibrated_range": [
+    6.357797526129948,
+    12.782694233519909
+   ],
+   "frozen_cutoff": 0.3,
+   "usual_cutoff": 0.8250000000000003
+  }
+ }
+}

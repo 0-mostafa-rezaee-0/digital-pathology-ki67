@@ -1,0 +1,307 @@
+{
+ "Development pool": {
+  "nuclei": 30868,
+  "positive": 5432,
+  "positive_but_pale": 0.10787923416789397,
+  "negative_but_dark": 0.0001965717880169838,
+  "auc": 0.9882935854948895
+ },
+ "Test A": {
+  "nuclei": 41069,
+  "positive": 6874,
+  "positive_but_pale": 0.1520221123072447,
+  "negative_but_dark": 0.005410147682409709,
+  "auc": 0.9438725968908828
+ },
+ "Test B": {
+  "nuclei": 6149,
+  "positive": 1745,
+  "positive_but_pale": 0.002292263610315186,
+  "negative_but_dark": 0.01952770208900999,
+  "auc": 0.997336622866943
+ },
+ "regions": [
+  {
+   "region": "Lung_28000_20000",
+   "nuclei": 681,
+   "index": 46.25550660792951,
+   "positive_but_pale": 0.6317460317460317
+  },
+  {
+   "region": "Bladder_38000_46000",
+   "nuclei": 2072,
+   "index": 10.762548262548261,
+   "positive_but_pale": 0.4618834080717489
+  },
+  {
+   "region": "Bladder_48000_56000",
+   "nuclei": 1581,
+   "index": 6.578115117014548,
+   "positive_but_pale": 0.3557692307692308
+  },
+  {
+   "region": "Lung_26000_32000",
+   "nuclei": 784,
+   "index": 17.857142857142858,
+   "positive_but_pale": 0.32857142857142857
+  },
+  {
+   "region": "Lung_28000_42000",
+   "nuclei": 698,
+   "index": 18.76790830945559,
+   "positive_but_pale": 0.2900763358778626
+  },
+  {
+   "region": "Bladder_48000_78000",
+   "nuclei": 586,
+   "index": 38.737201365187715,
+   "positive_but_pale": 0.2775330396475771
+  },
+  {
+   "region": "Lung_26000_44000",
+   "nuclei": 896,
+   "index": 11.830357142857142,
+   "positive_but_pale": 0.2641509433962264
+  },
+  {
+   "region": "Bladder_48000_74000",
+   "nuclei": 757,
+   "index": 30.38309114927345,
+   "positive_but_pale": 0.25217391304347825
+  },
+  {
+   "region": "Bladder_48000_62000",
+   "nuclei": 1129,
+   "index": 13.551815766164749,
+   "positive_but_pale": 0.21568627450980393
+  },
+  {
+   "region": "Lung_26000_42000",
+   "nuclei": 957,
+   "index": 15.151515151515152,
+   "positive_but_pale": 0.20689655172413793
+  },
+  {
+   "region": "Lung_26000_40000",
+   "nuclei": 990,
+   "index": 14.343434343434344,
+   "positive_but_pale": 0.16901408450704225
+  },
+  {
+   "region": "Lung_26000_30000",
+   "nuclei": 980,
+   "index": 9.285714285714286,
+   "positive_but_pale": 0.15384615384615385
+  },
+  {
+   "region": "Lung_28000_44000",
+   "nuclei": 891,
+   "index": 11.335578002244668,
+   "positive_but_pale": 0.1485148514851485
+  },
+  {
+   "region": "Lung_28000_40000",
+   "nuclei": 750,
+   "index": 7.066666666666667,
+   "positive_but_pale": 0.1320754716981132
+  },
+  {
+   "region": "Lung_32000_34000",
+   "nuclei": 816,
+   "index": 19.240196078431374,
+   "positive_but_pale": 0.12738853503184713
+  },
+  {
+   "region": "Lung_28000_14000",
+   "nuclei": 784,
+   "index": 11.096938775510203,
+   "positive_but_pale": 0.12643678160919541
+  },
+  {
+   "region": "Bladder_38000_40000",
+   "nuclei": 1230,
+   "index": 20.243902439024392,
+   "positive_but_pale": 0.11646586345381527
+  },
+  {
+   "region": "Bladder_38000_42000",
+   "nuclei": 1127,
+   "index": 17.657497781721386,
+   "positive_but_pale": 0.11557788944723618
+  },
+  {
+   "region": "Lung_28000_34000",
+   "nuclei": 661,
+   "index": 12.556732223903177,
+   "positive_but_pale": 0.10843373493975904
+  },
+  {
+   "region": "Lung_36000_34000",
+   "nuclei": 985,
+   "index": 21.82741116751269,
+   "positive_but_pale": 0.10697674418604651
+  },
+  {
+   "region": "Lung_30000_40000",
+   "nuclei": 947,
+   "index": 10.876451953537487,
+   "positive_but_pale": 0.10679611650485436
+  },
+  {
+   "region": "Lung_36000_38000",
+   "nuclei": 744,
+   "index": 17.607526881720432,
+   "positive_but_pale": 0.0916030534351145
+  },
+  {
+   "region": "Bladder_48000_68000",
+   "nuclei": 662,
+   "index": 23.564954682779458,
+   "positive_but_pale": 0.08974358974358974
+  },
+  {
+   "region": "Bladder_38000_38000",
+   "nuclei": 562,
+   "index": 29.8932384341637,
+   "positive_but_pale": 0.08928571428571429
+  },
+  {
+   "region": "Lung_34000_34000",
+   "nuclei": 712,
+   "index": 14.185393258426968,
+   "positive_but_pale": 0.0891089108910891
+  },
+  {
+   "region": "Lung_32000_36000",
+   "nuclei": 867,
+   "index": 20.761245674740483,
+   "positive_but_pale": 0.08888888888888889
+  },
+  {
+   "region": "Bladder_48000_72000",
+   "nuclei": 632,
+   "index": 28.79746835443038,
+   "positive_but_pale": 0.08791208791208792
+  },
+  {
+   "region": "Lung_28000_36000",
+   "nuclei": 866,
+   "index": 20.438799076212472,
+   "positive_but_pale": 0.0847457627118644
+  },
+  {
+   "region": "Lung_26000_34000",
+   "nuclei": 812,
+   "index": 15.270935960591133,
+   "positive_but_pale": 0.08064516129032258
+  },
+  {
+   "region": "Lung_26000_36000",
+   "nuclei": 700,
+   "index": 17.857142857142858,
+   "positive_but_pale": 0.08
+  },
+  {
+   "region": "Lung_26000_38000",
+   "nuclei": 817,
+   "index": 9.179926560587514,
+   "positive_but_pale": 0.08
+  },
+  {
+   "region": "Lung_28000_16000",
+   "nuclei": 864,
+   "index": 13.194444444444445,
+   "positive_but_pale": 0.07894736842105263
+  },
+  {
+   "region": "Lung_28000_18000",
+   "nuclei": 800,
+   "index": 11.375,
+   "positive_but_pale": 0.07692307692307693
+  },
+  {
+   "region": "Lung_36000_42000",
+   "nuclei": 968,
+   "index": 20.24793388429752,
+   "positive_but_pale": 0.07653061224489796
+  },
+  {
+   "region": "Lung_28000_22000",
+   "nuclei": 875,
+   "index": 20.914285714285715,
+   "positive_but_pale": 0.06557377049180328
+  },
+  {
+   "region": "Lung_28000_32000",
+   "nuclei": 733,
+   "index": 16.780354706684857,
+   "positive_but_pale": 0.06504065040650407
+  },
+  {
+   "region": "Lung_34000_26000",
+   "nuclei": 960,
+   "index": 24.895833333333332,
+   "positive_but_pale": 0.06276150627615062
+  },
+  {
+   "region": "Lung_34000_32000",
+   "nuclei": 789,
+   "index": 20.15209125475285,
+   "positive_but_pale": 0.050314465408805034
+  },
+  {
+   "region": "Lung_28000_28000",
+   "nuclei": 1105,
+   "index": 8.054298642533936,
+   "positive_but_pale": 0.0449438202247191
+  },
+  {
+   "region": "Lung_26000_28000",
+   "nuclei": 706,
+   "index": 10.48158640226629,
+   "positive_but_pale": 0.04054054054054054
+  },
+  {
+   "region": "Lung_36000_32000",
+   "nuclei": 768,
+   "index": 17.1875,
+   "positive_but_pale": 0.03787878787878788
+  },
+  {
+   "region": "Lung_32000_32000",
+   "nuclei": 784,
+   "index": 11.35204081632653,
+   "positive_but_pale": 0.033707865168539325
+  },
+  {
+   "region": "Lung_32000_40000",
+   "nuclei": 1049,
+   "index": 17.63584366062917,
+   "positive_but_pale": 0.032432432432432434
+  },
+  {
+   "region": "Lung_28000_30000",
+   "nuclei": 744,
+   "index": 11.693548387096774,
+   "positive_but_pale": 0.022988505747126436
+  },
+  {
+   "region": "Lung_28000_26000",
+   "nuclei": 903,
+   "index": 21.262458471760798,
+   "positive_but_pale": 0.010416666666666666
+  },
+  {
+   "region": "Lung_28000_24000",
+   "nuclei": 709,
+   "index": 17.207334273624824,
+   "positive_but_pale": 0.00819672131147541
+  },
+  {
+   "region": "Lung_34000_40000",
+   "nuclei": 636,
+   "index": 19.81132075471698,
+   "positive_but_pale": 0.007936507936507936
+  }
+ ]
+}

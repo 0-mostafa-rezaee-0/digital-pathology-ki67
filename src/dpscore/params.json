@@ -1,0 +1,12 @@
+{
+  "white_percentile": 95.0,
+  "smooth": 2.0,
+  "local": 30.0,
+  "offset": 0.03,
+  "min_area": 80,
+  "seed_smooth": 2.0,
+  "seed_radius": 9,
+  "dab_positive": 0.125,
+  "dab_moderate": 0.31,
+  "dab_strong": 0.68
+}

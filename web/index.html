@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ki-67 digital score: rules against a small network</title>
+  <meta name="description" content="Counts brown and blue nuclei in a Ki-67 IHC tile with two methods, in your browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ki-67 digital score</h1>
+      <p>Ki-67 marks dividing cells brown. The <strong>labeling index</strong> is the share of nuclei that
+        are brown. This page measures it twice: with hand-written rules (version 1) and with a small
+        trained network (version 2).</p>
+      <p class="warning"><strong>Research demo, not a diagnostic tool.</strong>
+        It counts every nucleus, not only tumor cells. Images you open stay in your browser.</p>
+    </header>
+
+    <section aria-labelledby="choose">
+      <h2 id="choose">1. Choose a tile</h2>
+      <div id="samples" class="samples"></div>
+      <label class="upload">Or open your own (Ki-67 brown, blue counterstain, 40x)
+        <input id="file" type="file" accept="image/png,image/jpeg,image/webp">
+      </label>
+    </section>
+
+    <section aria-labelledby="result">
+      <h2 id="result">2. Compare the two methods</h2>
+      <p id="status" role="status">Loading…</p>
+      <div class="scroll">
+        <table class="scores">
+          <thead><tr><th scope="col">Method</th><th scope="col">Labeling index</th><th scope="col">Nuclei</th>
+            <th scope="col">Brown</th><th scope="col">H-score</th></tr></thead>
+          <tbody>
+            <tr id="row-v1"><th scope="row">Version 1, rules</th><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+            <tr id="row-v2"><th scope="row">Version 2, network</th><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+            <tr id="row-truth"><th scope="row">Annotated by the dataset authors</th><td>–</td><td>–</td><td>–</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="note" class="muted"></p>
+      <fieldset class="switch">
+        <legend>Outlines in the picture</legend>
+        <label><input type="radio" name="show" value="v1"> Version 1</label>
+        <label><input type="radio" name="show" value="v2" checked> Version 2</label>
+        <label><input type="radio" name="show" value="none"> None</label>
+        <span class="key"><span class="swatch positive"></span>positive
+          <span class="swatch negative"></span>negative</span>
+      </fieldset>
+      <canvas id="view" width="512" height="512" role="img" aria-label="Tissue tile with outlined nuclei"></canvas>
+      <div class="controls">
+        <label for="cutoff1">Version 1: how brown counts as positive <output id="cutoff1Value" for="cutoff1"></output></label>
+        <input id="cutoff1" type="range" min="0.02" max="0.6" step="0.005">
+        <label for="cutoff2">Version 2: how sure the network must be <output id="cutoff2Value" for="cutoff2"></output></label>
+        <input id="cutoff2" type="range" min="0.05" max="0.95" step="0.05">
+        <button id="csv" type="button" disabled>Download nuclei (CSV)</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="where">
+      <h2 id="where">3. Where you look changes the score</h2>
+      <p>Each square is one field of about 0.5 mm from the test set, placed where it sat in the tissue.
+        The number is its labeling index in percent. A pathologist can report the whole area or only the
+        busiest field, the <strong>hotspot</strong>.</p>
+      <fieldset class="switch">
+        <legend>Tissue</legend>
+        <label><input type="radio" name="tissue" value="Lung" checked> Lung</label>
+        <label><input type="radio" name="tissue" value="Bladder"> Bladder</label>
+      </fieldset>
+      <fieldset class="switch">
+        <legend>Counted by</legend>
+        <label><input type="radio" name="source" value="truth" checked> Annotation</label>
+        <label><input type="radio" name="source" value="v1"> Version 1</label>
+        <label><input type="radio" name="source" value="net"> Version 2</label>
+      </fieldset>
+      <div class="scroll"><div id="map" class="map"></div></div>
+      <p id="fieldNote" class="muted" role="status"></p>
+      <p id="labelNote" class="muted"></p>
+      <dl class="cards">
+        <div><dt>Whole area</dt><dd id="global">–</dd><dd id="globalRange" class="small"></dd></div>
+        <div><dt>Hotspot</dt><dd id="hotspot">–</dd><dd id="hotspotCells" class="small"></dd></div>
+        <div><dt>Hotspot expected by luck alone</dt><dd id="luck">–</dd><dd class="small">if every field had the same true index</dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="trust">
+      <h2 id="trust">4. How far to trust it</h2>
+      <p>Average error of the index per tile, in percentage points, on tiles that neither method had seen.
+        Smaller is better.</p>
+      <div class="scroll"><table id="accuracy" class="scores"><thead></thead><tbody></tbody></table></div>
+      <ul id="caveats"></ul>
+    </section>
+
+    <footer>
+      Tiles and annotations: DeepLIIF dataset, Ghahremani et al. 2022,
+      <a href="https://zenodo.org/records/4751737">Zenodo</a>, CC BY 4.0, cropped to the IHC panel.
+    </footer>
+  </main>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>

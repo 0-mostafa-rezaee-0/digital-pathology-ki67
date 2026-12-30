@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpscore"
+version = "0.2.0"
+description = "Ki-67 digital score from IHC images: a small, readable research demo"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pillow>=10"]
+
+[project.optional-dependencies]
+net = ["onnxruntime>=1.18"]
+dev = ["pytest>=8", "scikit-image>=0.22", "ruff>=0.6", "onnxruntime>=1.18"]
+experiments = ["torch>=2.5", "onnx>=1.16", "onnxscript>=0.1", "pyarrow>=15", "matplotlib>=3.8", "scikit-image>=0.22"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dpscore = ["params.json", "net_params.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
